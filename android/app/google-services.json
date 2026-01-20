@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "330620787401",
+    "project_id": "newnotifflutter",
+    "storage_bucket": "newnotifflutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330620787401:android:fe9d08094509a6f7878b18",
+        "android_client_info": {
+          "package_name": "com.example.note"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD72pRoJg_oiW3npZbQvFlhM83wsXC-uIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
